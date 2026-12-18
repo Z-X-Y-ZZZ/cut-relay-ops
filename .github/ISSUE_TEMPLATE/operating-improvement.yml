@@ -1,0 +1,30 @@
+name: 业务建议
+description: 提出一种可复演的角色、门槛或交接改进（仅合成素材）
+title: '[框架] '
+body:
+- type: markdown
+  attributes:
+    value: 请仅提交可公开的原创合成复现。不上传客户片段、未发行素材、真实合同、个人身份或联系方式、账号、密钥和私有链接。
+- type: textarea
+  id: pain
+  attributes:
+    label: 哪个角色在什么场景遇到问题
+  validations:
+    required: true
+- type: textarea
+  id: trial
+  attributes:
+    label: 提议的改动、反例、验收与退出条件
+  validations:
+    required: true
+- type: textarea
+  id: sources
+  attributes:
+    label: 一手依据与再分发许可（如适用）
+- type: checkboxes
+  id: synthetic
+  attributes:
+    label: 公开反馈数据边界
+    options:
+    - label: 我仅提供可公开的原创合成资料，不含未发行素材、合同、身份、凭证或私有链接。
+      required: true
